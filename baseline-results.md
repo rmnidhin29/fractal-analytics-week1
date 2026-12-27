@@ -4,32 +4,35 @@
 
 | Skill | Starting Level |
 |---|---|
-| Python Programming | Beginner |
+| Python Programming | Basic knowledge |
 | Programming Logic | Beginner |
 | Data Analysis | Beginner |
 | Data Handling | Beginner |
-| GitHub | Basic account experience |
+| GitHub | Basic familiarity |
 
-## 2. Learning Goals
+## 2. Learning Objectives
 
-- Understand basic Python programming.
-- Learn programming logic and problem-solving.
+- Strengthen Python programming fundamentals.
+- Improve logical thinking and problem-solving.
 - Understand datasets and data types.
-- Learn how to work with data using Python.
-- Become familiar with GitHub repositories.
+- Learn basic data handling and analysis.
+- Practise using GitHub for project documentation.
 
 ## 3. Baseline Assessment
 
-**Starting Experience:** Absolute beginner in coding.
+**Starting Experience:** Familiar with a few Python fundamentals but require further practice.
 
-**Current Strengths:** Willingness to learn and complete the challenge.
+**Existing Knowledge:** Basic Python syntax and introductory programming concepts.
 
-**Areas to Improve:** Python, programming logic, and data analysis.
+**Areas for Improvement:** Programming logic, data manipulation and data analysis.
 
 ## 4. Week 1 Progress
 
-Repository created: Yes
+- Created a GitHub repository.
+- Added a README file.
+- Created and committed baseline documentation.
+- Practised Python output using `print()`.
+- Practised variables and basic data types.
+- Practised accepting user input using `input()`.
 
-Baseline assessment documented: Yes
-
-**Next Step:** Begin Python fundamentals and practise basic programming exercises.
+**Next Step:** Continue Python fundamentals and begin working with simple datasets.
